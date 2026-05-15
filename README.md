@@ -1,19 +1,19 @@
 # Smart-Grid
 Hello! This is my Database Management System (DBMS) project. Below is the breakdown of the project structure and the technologies used in each directory.
 
-📂 Project Structure
+Project Structure
 smart grid and load shedding management: This folder contains the core logic of the application, developed using Java.
 
 smart_grid: This directory manages the backend data and contains the SQL/Database scripts and configurations.
 
 smart_grid_project: This folder holds the web interface files, including PHP for server-side scripting, along with HTML and CSS for the design and layout.
 
-🛠️ Tech Stack
+Tech Stack
 Backend: Java
 Database: MySQL (XAMPP)
 Web Frontend: HTML, CSS, PHP
 Tools: Apache NetBeans, VS Code
-🚀 Setup and Installation
+Setup and Installation
 Follow these steps to set up the project on your local machine:
 1. Database Configuration
 Open XAMPP Control Panel and start the Apache and MySQL modules.
